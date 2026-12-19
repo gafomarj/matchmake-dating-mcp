@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.fly.matchmaker-live/matchmake-dating",
+  "title": "MatchMake",
+  "description": "Dating MCP server for adults. Search local profiles by mutual preferences with your AI assistant.",
+  "version": "0.5.0",
+  "websiteUrl": "https://matchmaker-live.fly.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://matchmaker-live.fly.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gafomarj/matchmake-dating-mcp",
+    "source": "github"
+  }
+}
