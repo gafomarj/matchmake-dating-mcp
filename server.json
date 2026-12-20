@@ -3,7 +3,7 @@
   "name": "dev.fly.matchmaker-live/matchmake-dating",
   "title": "MatchMake",
   "description": "Dating MCP server for adults. Search local profiles by mutual preferences with your AI assistant.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "websiteUrl": "https://matchmaker-live.fly.dev/",
   "remotes": [
     {
@@ -14,5 +14,14 @@
   "repository": {
     "url": "https://github.com/gafomarj/matchmake-dating-mcp",
     "source": "github"
-  }
+  },
+  "icons": [
+    {
+      "src": "https://matchmaker-live.fly.dev/matchmake-circle.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }

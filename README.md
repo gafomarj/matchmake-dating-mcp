@@ -1,4 +1,4 @@
-# MatchMake · Dating MCP server
+# <img src="matchmake.png" width="32" height="32" alt=""> MatchMake · Dating MCP server
 
 [Meet people nearby](https://matchmaker-live.fly.dev/join) · [Connect an assistant](https://matchmaker-live.fly.dev/connect) · [Toronto guide](https://matchmaker-live.fly.dev/toronto)
 
