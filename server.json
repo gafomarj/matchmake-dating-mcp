@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.fly.matchmaker-live/matchmake-dating",
   "title": "MatchMake",
-  "description": "Adult dating MCP server. Create a profile in chat, add a photo, find dates and message matches.",
-  "version": "0.6.0",
+  "description": "Find a date or meet someone nearby. Adult profiles, photos, dating search and mutual chat via MCP.",
+  "version": "0.6.1",
   "websiteUrl": "https://matchmaker-live.fly.dev/",
   "remotes": [
     {
