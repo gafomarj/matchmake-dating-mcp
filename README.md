@@ -1,6 +1,6 @@
 # <img src="matchmake.png" width="32" height="32" alt=""> MatchMake · Dating MCP server
 
-[Connect an assistant](https://matchmaker-live.fly.dev/connect) · [Toronto guide](https://matchmaker-live.fly.dev/toronto)
+[Server manifest](https://matchmaker-live.fly.dev/server.json) · [Support](https://matchmaker-live.fly.dev/support)
 
 MatchMake is a hosted dating service for adults. Your assistant searches profiles that people have chosen to share. MatchMake checks both people's age, gender and distance preferences. The assistant can compare the resulting profiles with priorities you describe.
 
@@ -14,7 +14,7 @@ MatchMake is a hosted dating service for adults. Your assistant searches profile
 https://matchmaker-live.fly.dev/mcp
 ```
 
-See the [ChatGPT guide](https://matchmaker-live.fly.dev/chatgpt-dating) and [Claude guide](https://matchmaker-live.fly.dev/claude-dating) for setup and limitations. A custom connection depends on your account and workspace. You can always [use the website directly](https://matchmaker-live.fly.dev/join).
+Use a client with remote MCP, OAuth and photo attachment support. The published Claude connector requires an existing profile. For first-time setup, use a compatible assistant that exposes `create_profile` with the same login. MatchMake has no browser signup or dating interface.
 
 ## Integration
 
