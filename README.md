@@ -1,6 +1,6 @@
 # <img src="matchmake.png" width="32" height="32" alt=""> MatchMake · Dating MCP server
 
-**Your AI already knows you. Let it find someone.**
+**Your AI already knows you. Let it find your match.**
 
 **No website signup.** Ask your assistant to find a date. MatchMake checks for a profile and helps you create one inside the conversation if needed. Older instructions to register on a website or upload photos there are obsolete.
 
