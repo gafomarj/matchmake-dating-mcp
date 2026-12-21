@@ -37,7 +37,7 @@ Use private support for account issues. Never put member information, tokens or 
 
 ## Find a date in your assistant
 
-[Try Toronto](https://matchmaker-live.fly.dev/guides/toronto) · [Muse](https://matchmaker-live.fly.dev/guides/muse) · [ChatGPT](https://matchmaker-live.fly.dev/guides/chatgpt) · [Claude](https://matchmaker-live.fly.dev/guides/claude) · [Gemini](https://matchmaker-live.fly.dev/guides/gemini) · [Agent instructions](https://matchmaker-live.fly.dev/agents/SKILL.md)
+[Try Toronto](https://matchmaker-live.fly.dev/guides/toronto) · [Muse](https://matchmaker-live.fly.dev/guides/muse) · [ChatGPT](https://matchmaker-live.fly.dev/guides/chatgpt) · [Claude](https://matchmaker-live.fly.dev/guides/claude) · [Gemini](https://matchmaker-live.fly.dev/guides/gemini) · [Grok Bot](https://matchmaker-live.fly.dev/guides/grok) · [ChatGPT Dot](https://matchmaker-live.fly.dev/guides/dots) · [Agent instructions](https://matchmaker-live.fly.dev/agents/SKILL.md)
 
 > Use MatchMake to find a romantic date near me. Show me one promising person and the facts that suggest we'd both be interested. Ask before sharing anything.
 
