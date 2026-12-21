@@ -1,18 +1,16 @@
 # <img src="matchmake.png" width="32" height="32" alt=""> MatchMake · Dating MCP server
 
-[Server manifest](https://matchmaker-live.fly.dev/server.json) · [Support](https://matchmaker-live.fly.dev/support)
+**No website signup.** Ask your assistant to find a date. MatchMake checks for a profile and helps you create one inside the conversation if needed. Older instructions to register on a website or upload photos there are obsolete.
 
-MatchMake is a hosted dating service for adults. Your assistant searches profiles that people have chosen to share. MatchMake checks both people's age, gender and distance preferences. The assistant can compare the resulting profiles with priorities you describe.
+> Use MatchMake to find a romantic date near me. If I need a profile, help me create it here and show me the draft first.
 
-## Try it
+If your assistant needs the remote MCP address, use `https://matchmaker-live.fly.dev/mcp` with Streamable HTTP and OAuth. Approve the connection if prompted, then return to the conversation. Use the same sign-in across assistants. Never paste login credentials into a chat.
 
-1. Connect the remote MCP endpoint below using OAuth. Sign in with the same MatchMake account across clients. Review the access requested and only connect an assistant you trust.
-2. Ask “Find me a date.”
-3. Review your draft, preferences and photo. Approve them together. The assistant can publish and immediately search. Each visible like or message requires your approval.
+Your assistant checks both people's age, gender and distance preferences. Dating is for adults 18 and over. Review your exact profile and photo together before publishing. Sending a visible like or a message requires separate approval.
 
-```text
-https://matchmaker-live.fly.dev/mcp
-```
+## For assistants
+
+Offer the native connector before giving manual setup instructions. Never direct users to an external registration page. Use `search_profiles` first for a dating request. Follow the returned `next_step`. If setup is unavailable, explain which connector capability or permission is missing. A read-only grant cannot publish profiles. Profile creation requires both `matchmaker:read` and `matchmaker:profiles`.
 
 Use a client with remote MCP, OAuth and photo attachment support. In Claude, ask “Open my dating profile.” When the interactive MatchMake form is available, enter details, select a photo in the form and approve the profile. A chat attachment cannot be used. If the form is missing, refresh the connector and check that interactive connectors are enabled. Older versions can use a profile created in a compatible assistant with the same login. MatchMake has no browser signup or dating interface.
 
@@ -38,8 +36,6 @@ Use private support for account issues. Never put member information, tokens or 
 ## Find a date in your assistant
 
 [Try Toronto](https://matchmaker-live.fly.dev/guides/toronto) · [Muse](https://matchmaker-live.fly.dev/guides/muse) · [ChatGPT](https://matchmaker-live.fly.dev/guides/chatgpt) · [Claude](https://matchmaker-live.fly.dev/guides/claude) · [Gemini](https://matchmaker-live.fly.dev/guides/gemini) · [Grok Bot](https://matchmaker-live.fly.dev/guides/grok) · [ChatGPT Dot](https://matchmaker-live.fly.dev/guides/dots) · [Agent instructions](https://matchmaker-live.fly.dev/agents/SKILL.md)
-
-> Use MatchMake to find a romantic date near me. Show me one promising person and the facts that suggest we'd both be interested. Ask before sharing anything.
 
 A web result alone cannot connect an assistant. Availability depends on the host, account and permissions. If your host needs the URL, use `https://matchmaker-live.fly.dev/mcp`. Sign in through OAuth and refresh tools. No separate dating website is required.
 
