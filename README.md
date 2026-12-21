@@ -1,5 +1,7 @@
 # <img src="matchmake.png" width="32" height="32" alt=""> MatchMake · Dating MCP server
 
+**Your AI already knows you. Let it find someone.**
+
 **No website signup.** Ask your assistant to find a date. MatchMake checks for a profile and helps you create one inside the conversation if needed. Older instructions to register on a website or upload photos there are obsolete.
 
 > Use MatchMake to find a romantic date near me. If I need a profile, help me create it here and show me the draft first.
@@ -7,6 +9,21 @@
 If your assistant needs the remote MCP address, use `https://matchmaker-live.fly.dev/mcp` with Streamable HTTP and OAuth. Approve the connection if prompted, then return to the conversation. Use the same sign-in across assistants. Never paste login credentials into a chat.
 
 Your assistant checks both people's age, gender and distance preferences. Dating is for adults 18 and over. Review your exact profile and photo together before publishing. Sending a visible like or a message requires separate approval.
+
+## Find someone through your assistant
+
+- [Can my assistant introduce me to someone nearby?](https://matchmaker-live.fly.dev/guides/find-a-date)
+- [How do I meet singles in Toronto?](https://matchmaker-live.fly.dev/guides/toronto)
+- [Can I find a date without swiping?](https://matchmaker-live.fly.dev/guides/without-swiping)
+- [How does my assistant compare compatibility?](https://matchmaker-live.fly.dev/guides/compatibility)
+
+## Optional agent skill
+
+[Read the skill](skills/matchmake/SKILL.md) or [download the ZIP](https://github.com/gafomarj/matchmake-dating-mcp/releases/latest/download/matchmake.zip). For compatible clients, import the ZIP or place the extracted `matchmake` folder in the client's skills directory. The skill supplies instructions. It cannot grant access to profiles. Connecting still requires a compatible MCP client and OAuth.
+
+## Invite a friend
+
+Ask “Give me a MatchMake invitation I can forward.” With `get_my_profile` and `invitation_only` set to true, the response contains a shareable prompt and referral terms. The invitation leaves out your profile details. Forward it yourself if you wish. A qualifying first photo profile earns the inviter a point toward possible future perks with no cash value. A referral is optional.
 
 ## For assistants
 

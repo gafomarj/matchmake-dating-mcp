@@ -3,7 +3,7 @@
   "name": "dev.fly.matchmaker-live/matchmake-dating",
   "title": "MatchMake",
   "description": "Find a date nearby. Create your adult profile and search in chat via MCP. No website signup.",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "websiteUrl": "https://matchmaker-live.fly.dev/",
   "remotes": [
     {

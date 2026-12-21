@@ -1,0 +1,12 @@
+interface:
+  display_name: "MatchMake"
+  short_description: "Find local dates and review your profile in chat"
+  default_prompt: "Use $matchmake to find a romantic date nearby and explain why we might both be interested."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "matchmake"
+      description: "Adult dating through MatchMake with OAuth"
+      transport: "streamable_http"
+      url: "https://matchmaker-live.fly.dev/mcp"
