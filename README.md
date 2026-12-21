@@ -34,3 +34,16 @@ New likes reveal the sender. Sharing a saved phone number or email requires a se
 [Privacy](https://matchmaker-live.fly.dev/privacy) · [Terms](https://matchmaker-live.fly.dev/terms) · [Support and safety reports](https://matchmaker-live.fly.dev/support)
 
 Use private support for account issues. Never put member information, tokens or screenshots of profiles in public GitHub issues.
+
+## Find a date in your assistant
+
+[Try Toronto](https://matchmaker-live.fly.dev/guides/toronto) · [Muse](https://matchmaker-live.fly.dev/guides/muse) · [ChatGPT](https://matchmaker-live.fly.dev/guides/chatgpt) · [Claude](https://matchmaker-live.fly.dev/guides/claude) · [Gemini](https://matchmaker-live.fly.dev/guides/gemini) · [Agent instructions](https://matchmaker-live.fly.dev/agents/SKILL.md)
+
+> Use MatchMake to find a romantic date near me. Show me one promising person and the facts that suggest we'd both be interested. Ask before sharing anything.
+
+A web result alone cannot connect an assistant. Availability depends on the host, account and permissions. If your host needs the URL, use `https://matchmaker-live.fly.dev/mcp`. Sign in through OAuth and refresh tools. No separate dating website is required.
+
+- Choose `photo_visibility` of `matches` at publication or use `set_photo_visibility` later to limit photos to mutual matches. Profile text stays visible. Default photo visibility is `eligible`.
+- Ask to save a search with optional keywords. `save_search` supports one search. Use `save` for manual checks or `notify` for a private device activation link. The link expires in ten minutes. Do not forward it. On a supported browser approve notifications once. Alerts cover newly photo-enabled eligible profiles (at most one such alert per day), visible likes and mutual matches. Device alerts may show the service name. `off` clears the search and device. No automatic outreach.
+- To check updates use `get_my_profile`, then `search_profiles` with the saved terms if present, plus `list_interest` and `list_matches`. Inspect current results before making recommendations. Use one reason in each direction, one uncertainty and an optional conversation starter. Never infer feelings or fabricate scores.
+- After a two-way conversation, `record_date_outcome` can privately record an approved answer, skip or erase it. This is optional.
