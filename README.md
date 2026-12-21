@@ -21,6 +21,8 @@ Your assistant checks both people's age, gender and distance preferences. Dating
 
 [Read the skill](skills/matchmake/SKILL.md) or [download the ZIP](https://github.com/gafomarj/matchmake-dating-mcp/releases/latest/download/matchmake.zip). For compatible clients, import the ZIP or place the extracted `matchmake` folder in the client's skills directory. The skill supplies instructions. It cannot grant access to profiles. Connecting still requires a compatible MCP client and OAuth.
 
+Clients that support the [Agent Plugins standard](https://agent-plugins.org/) can load this repository as a plugin. The root manifest and MCP config include the skill and remote endpoint. For a skill-only install through the skills CLI, use `npx skills add gafomarj/matchmake-dating-mcp --skill matchmake`. Review third-party tools before installing.
+
 ## Invite a friend
 
 Ask “Give me a MatchMake invitation I can forward.” With `get_my_profile` and `invitation_only` set to true, the response contains a shareable prompt and referral terms. The invitation leaves out your profile details. Forward it yourself if you wish. A qualifying first photo profile earns the inviter a point toward possible future perks with no cash value. A referral is optional.

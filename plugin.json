@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "matchmake",
+  "version": "0.7.2",
+  "description": "Help adults find a romantic date nearby through their own AI assistant. Create a profile, compare local singles and approve introductions in chat.",
+  "author": {"name": "Zack Dulberg"},
+  "homepage": "https://matchmaker-live.fly.dev/guides/start",
+  "repository": "https://github.com/gafomarj/matchmake-dating-mcp",
+  "keywords": ["dating", "matchmaking", "local singles", "introductions"]
+}
