@@ -4,7 +4,7 @@
   "version": "0.7.3",
   "description": "Find nearby dates and activity partners. Compare shared interests and message mutual matches. Adults only.",
   "author": {
-    "name": "Zack Dulberg"
+    "name": "MatchMake"
   },
   "homepage": "https://matchmaker-live.fly.dev/guides/start",
   "repository": "https://github.com/gafomarj/matchmake-dating-mcp",

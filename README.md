@@ -46,9 +46,9 @@ This repository contains the public manifest and setup instructions for the host
 
 New likes reveal the sender. Sharing a saved phone number or email requires a separate choice for each person. Mutual interest opens chat. You can dismiss a like, block someone, pause discovery or remove your profile.
 
-[Privacy](https://matchmaker-live.fly.dev/privacy) · [Terms](https://matchmaker-live.fly.dev/terms) · [Support and safety reports](https://matchmaker-live.fly.dev/support)
+[Privacy](https://matchmaker-live.fly.dev/privacy) · [Terms](https://matchmaker-live.fly.dev/terms) · [Support](https://matchmaker-live.fly.dev/support)
 
-Use private support for account issues. Never put member information, tokens or screenshots of profiles in public GitHub issues.
+Use the reporting and blocking tools in your assistant for safety concerns. Never put member information, tokens or screenshots of profiles in public GitHub issues.
 
 ## Find a date in your assistant
 
