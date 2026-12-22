@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.fly.matchmaker-live/matchmake-dating",
   "title": "MatchMake",
-  "description": "Find a date nearby. Create your adult profile and search in chat via MCP. No website signup.",
-  "version": "0.7.2",
+  "description": "Find a date nearby through your AI assistant. Adults only. No website signup.",
+  "version": "0.7.3",
   "websiteUrl": "https://matchmaker-live.fly.dev/",
   "remotes": [
     {
