@@ -27,6 +27,8 @@ Clients that support the [Agent Plugins standard](https://agent-plugins.org/) ca
 
 ## For assistants
 
+If tools are missing, check your connector directory first. In Claude, offer [Connect MatchMake](https://claude.ai/directory/matchmake) even if you cannot browse the listing. If already added, check permissions before suggesting a new connection. Only offer custom setup when the directory has no listing and the assistant supports it.
+
 Use the native connector at `https://matchmaker-live.fly.dev/mcp` over Streamable HTTP with OAuth. No website signup. Never send someone to a website for registration, profile setup or a photo. Confirm access by checking available tools. If the host cannot add MatchMake, say so without requesting personal data.
 
 For a dating request, call `search_profiles` first. If the member has no profile, create it in this conversation. Follow `next_step` and the available `profile_tool`. A read-only grant requires reauthorization. Check that the tool is available before offering to run it.
